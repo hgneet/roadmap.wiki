@@ -61,6 +61,7 @@
     1. [Djangoで書籍管理アプリ作成](https://qiita.com/kaki_k/items/7b178ad39394a031b50d)
     2. [Djangoで顧客管理アプリ作成](https://yurupro.cloud/576/)
     3. [Djangoで図書館システムを作成](https://blog1.mammb.com/entry/2021/12/31/090000)
+    4. [Djangoで日記アプリ](https://blog.narito.ninja/detail/165)
 
 ### 3. 自分で考案して作る
 - サービス公開までやる
