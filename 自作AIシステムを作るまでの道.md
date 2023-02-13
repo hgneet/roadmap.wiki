@@ -1,7 +1,7 @@
 # 目標
 自作AIシステムを作る
 
-# AI(https://qiita.com/Yuki_Kaggler/items/8ffe2ffa6f020e09cfd3)
+# AI
 ## AIのお勉強の流れ
 1. kaggleを通してAIを使ってみる
 2. 既存のAIを丸パクリで作る
@@ -10,6 +10,7 @@
 
 ## kaggle
 ・kaggleを通してAIを使ってみる
+・[このへん](https://qiita.com/Yuki_Kaggler/items/8ffe2ffa6f020e09cfd3)を参考
 
 ### 目標
 - テーブルコンペに参加（Titanicコンペ ・ House Prise コンペ）
