@@ -9,8 +9,8 @@
 4. 自分でアルゴリズムを考案して作る 
 
 ## kaggle
-・kaggleを通してAIを使ってみる
-・[このへん](https://qiita.com/Yuki_Kaggler/items/8ffe2ffa6f020e09cfd3)を参考
+- kaggleを通してAIを使ってみる
+- [このへん](https://qiita.com/Yuki_Kaggler/items/8ffe2ffa6f020e09cfd3)を参考
 
 ### 目標
 - テーブルコンペに参加（Titanicコンペ ・ House Prise コンペ）
