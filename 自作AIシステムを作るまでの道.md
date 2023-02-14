@@ -58,6 +58,8 @@
 - 図書管理システムをアレンジして、自分の書籍管理システム
 - Google Books API,openBD
 - このあたりでgit、dockerを導入したい
+    - [[クィックスタート: Compose と Django - Docker ドキュメント](https://docs.docker.jp/compose/django.html)]
+    - [VS Code+Dockerで簡単構築](https://chigusa-web.com/blog/django-vscode-docker/)
 - 参考になりそうなサイト
     1. [Djangoで書籍管理アプリ作成](https://qiita.com/kaki_k/items/7b178ad39394a031b50d)
     2. [Djangoで顧客管理アプリ作成](https://yurupro.cloud/576/)
