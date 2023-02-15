@@ -4,6 +4,7 @@
 # やること
 - [Web開発]()
 - [AI]()
+- [英語](https://github.com/hgneet/roadmap/wiki/%E8%8B%B1%E8%AA%9E#%E8%8B%B1%E8%AA%9E)
 
 # 次のフェーズ
 ## テスト
