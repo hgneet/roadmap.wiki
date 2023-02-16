@@ -36,6 +36,9 @@
 - webアプリ、ハードウェア、ものづくり、AI、ロボット、メカトロニクス、小ネタ
 - ハッシュタグ管理もしたい
 - アイコンで管理もしたい
+### 類似サイト
+- [ideee](https://www.ideee.tech/about?utm_source=qiita&utm_medium=article&utm_id=launch_post)←ほぼこれ。ただし使いにくい。
+- [Somebody Make This](https://www.reddit.com/r/SomebodyMakeThis/)←これくらいがいい
 
 ## 麻雀の点数計算
 
