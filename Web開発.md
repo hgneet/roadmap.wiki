@@ -116,3 +116,4 @@
 - kubernetes
 - vmware
 - javaでサーブレット作る（[リンク](https://ksuap.github.io/2016spring/library/index.html)）
+- https://www.amazon.co.jp/gp/product/B01KSUGP28?ref_=dbs_p_nmg_rwt_anx_cl_1&storeType=ebooks
