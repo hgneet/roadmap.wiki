@@ -37,7 +37,7 @@
 - ハッシュタグ管理もしたい
 - アイコンで管理もしたい
 ### 類似サイト
-- [ideee](https://www.ideee.tech/about?utm_source=qiita&utm_medium=article&utm_id=launch_post)←ほぼこれ。ただし使いにくい。
+- [ideee](https://www.ideee.tech/about?utm_source=qiita&utm_medium=article&utm_id=launch_post)←ほぼこれ。
 - [Somebody Make This](https://www.reddit.com/r/SomebodyMakeThis/)←これくらいがいい
 
 ## 麻雀の点数計算
@@ -108,6 +108,13 @@
 
 ## 試験計画書、手順書管理ツール
 - 試験IDの管理
+- javaで開発したい：導入しやすいように
+- excelとして出力
+- フォーマット設定機能
+- SIer業界ではドキュメント作成で伝統的にOfficeファイルが事実上必須になっている。
+- office製品との互換性を持たせて、これまでの業務形態を変更することなく作業を効率化する。
+- Excelに常にバックアップを取るようにする。「Excel反映」ボタンを作る？commit的な。
+
 
 ## ソフトウェアの構造をアニメーション化
 - パッケージや処理の塊同士のデータの流れ
