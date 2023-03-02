@@ -30,7 +30,7 @@
     - お店や観光地の情報を連携
     - 観光日記、メモを連携
 - システムの動き、データの動きを自動で可視化、アニメーション化
-
+- ハンバーガーメニュー：[参考](https://office54.net/iot/bootstrap5/template-sidemenu-create)
 ## AI
 - 研究者への道を考える
 - kaggleでexpertを目指す（1gold,2silver）
