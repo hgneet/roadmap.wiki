@@ -32,6 +32,7 @@
     - 観光日記、メモを連携
 - システムの動き、データの動きを自動で可視化、アニメーション化
 - ハンバーガーメニュー：[参考](https://office54.net/iot/bootstrap5/template-sidemenu-create)
+- パワポから文章構造(json)を抽出する
 ## AI
 - 研究者への道を考える
 - kaggleでexpertを目指す（1gold,2silver）
