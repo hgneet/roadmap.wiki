@@ -34,6 +34,7 @@
 - ハンバーガーメニュー：[参考](https://office54.net/iot/bootstrap5/template-sidemenu-create)
 - JUnit
 - オープンソースソフトウェアに参加
+- google place api
 
 ## AI
 - 研究者への道を考える
